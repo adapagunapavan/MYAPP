@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.db
+.env
+toolbox/
+.toolbox/
+.idea/
+.vscode/
+*.log
+static/qrcodes/
